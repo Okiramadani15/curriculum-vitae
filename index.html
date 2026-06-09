@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oki Ramadani — Full-Stack Developer</title>
+  <meta name="description" content="Software engineer with 5+ years building production systems across backend, full-stack web, mobile, and ERP." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
+  <meta name="theme-color" content="#111111" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  <meta name="apple-mobile-web-app-title" content="Oki Ramadani" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">Oki Ramadani</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="mailto:okiramadani691@gmail.com" class="nav-btn">Hire me</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="menu">
+        <span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="container hero-inner">
+
+      <div class="hero-text">
+        <div class="hero-eyebrow">
+          Based in Medan, Indonesia · Open to opportunities
+        </div>
+        <h1 class="hero-title">
+          Hi, I'm <span class="name-highlight">Oki</span><br>
+          Odoo ERP Developer<br>
+          <span class="title-muted">& Full-Stack Engineer</span>
+        </h1>
+        <div class="odoo-badge-row">
+          <span class="odoo-badge">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+            Odoo 18 Community
+          </span>
+          <span class="odoo-badge">Custom Modules</span>
+          <span class="odoo-badge">HRIS & RBAC</span>
+          <span class="odoo-badge">ERP Technical</span>
+        </div>
+        <p class="hero-desc">
+          Odoo ERP developer & full-stack engineer with 3+ years shipping production systems.
+          I specialise in custom Odoo module development, HRIS implementation, and end-to-end
+          ERP deployment — from business requirements to live production.
+        </p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn-main">See my work</a>
+          <a href="#contact" class="btn-ghost">Get in touch</a>
+        </div>
+        <div class="hero-info-row">
+          <span class="hi-item">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Medan, Indonesia
+          </span>
+          <span class="hi-sep"></span>
+          <span class="hi-item">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+            github.com/Okiramadani15
+          </span>
+          <span class="hi-sep"></span>
+          <span class="hi-item">🇮🇩 Indonesian · English</span>
+        </div>
+      </div>
+
+      <div class="hero-photo">
+        <div class="photo-box">
+          <img src="images/foto1.jpeg" alt="Oki Ramadani" />
+        </div>
+        <div class="photo-card card-top">
+          <span class="pc-num">3+</span>
+          <span class="pc-label">Years exp.</span>
+        </div>
+        <div class="photo-card card-bot">
+          <div class="card-bot-text">
+            <small>Currently building</small>
+            <strong>Production Dashboard</strong>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Skill ticker -->
+    <div class="ticker-wrap">
+      <div class="ticker">
+        <span>Golang · NestJS · Next.js · React.js · PostgreSQL · Odoo 18 · WebSocket · REST API · React Native · MongoDB · Python · TypeScript · </span>
+        <span aria-hidden>Golang · NestJS · Next.js · React.js · PostgreSQL · Odoo 18 · WebSocket · REST API · React Native · MongoDB · Python · TypeScript · </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="two-col">
+        <div class="col-left">
+          <span class="sec-label">About me</span>
+          <h2 class="sec-title">Building things<br>that actually work</h2>
+        </div>
+        <div class="col-right">
+          <p>My core expertise is <strong>Odoo ERP development</strong> — architecting custom modules, extending core Odoo functionality with Python & XML, implementing HRIS systems with multi-tier RBAC, and translating complex business requirements into working ERP workflows.</p>
+          <p>Currently deployed a full HRIS on <strong>Odoo 18 Community</strong> at PT. Karyabhakti Manunggal — employee data, attendance, payroll prep, and three-tier access control built from scratch. Previously delivered Odoo customisations across HR, inventory, and sales for three PT. Yifang Group entities.</p>
+          <p>Beyond ERP, I build the surrounding systems — real-time dashboards, REST APIs in Golang, and full-stack web apps — so I can own the entire delivery cycle, not just the Odoo layer.</p>
+          <div class="stats-row">
+            <div class="stat">
+              <strong>3+</strong>
+              <span>Years experience</span>
+            </div>
+            <div class="stat">
+              <strong>10+</strong>
+              <span>Projects shipped</span>
+            </div>
+            <div class="stat">
+              <strong>25%</strong>
+              <span>Efficiency gain</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section sec-dark">
+    <div class="container">
+      <span class="sec-label light">Skills</span>
+      <h2 class="sec-title light">Tech stack</h2>
+      <div class="skills-rows">
+        <div class="skill-row skill-row-hero">
+          <span class="sk-cat sk-cat-hero">Odoo / ERP</span>
+          <div class="sk-tags">
+            <span class="sk-highlight">Odoo 18 Community</span>
+            <span class="sk-highlight">Custom Modules</span>
+            <span class="sk-highlight">Python / XML</span>
+            <span class="sk-highlight">HRIS</span>
+            <span class="sk-highlight">RBAC</span>
+            <span class="sk-highlight">ERP Technical</span>
+            <span class="sk-highlight">UAT & QA</span>
+          </div>
+        </div>
+        <div class="skill-row">
+          <span class="sk-cat">Languages</span>
+          <div class="sk-tags">
+            <span>Go (Golang)</span><span>Python</span><span>TypeScript</span><span>JavaScript</span><span>SQL</span>
+          </div>
+        </div>
+        <div class="skill-row">
+          <span class="sk-cat">Backend</span>
+          <div class="sk-tags">
+            <span>NestJS</span><span>Express.js</span><span>RESTful API</span><span>Socket.IO</span><span>JWT Auth</span>
+          </div>
+        </div>
+        <div class="skill-row">
+          <span class="sk-cat">Frontend</span>
+          <div class="sk-tags">
+            <span>Next.js</span><span>React.js</span><span>Vue.js</span><span>React Native</span><span>Tailwind CSS</span>
+          </div>
+        </div>
+        <div class="skill-row">
+          <span class="sk-cat">Database</span>
+          <div class="sk-tags">
+            <span>PostgreSQL</span><span>MongoDB</span><span>Relational schema</span><span>NoSQL design</span>
+          </div>
+        </div>
+        <div class="skill-row">
+          <span class="sk-cat">Tools</span>
+          <div class="sk-tags">
+            <span>Git</span><span>Linux</span><span>Agile / Scrum</span><span>Project Management</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="container">
+      <span class="sec-label">Experience</span>
+      <h2 class="sec-title">Where I've worked</h2>
+      <div class="exp-list">
+
+        <div class="exp-item">
+          <div class="exp-head">
+            <div>
+              <div class="exp-role-row">
+                <h3>Business Development & System Developer</h3>
+                <span class="badge-now">Now</span>
+              </div>
+              <p class="exp-meta">PT. Karyabhakti Manunggal Mill 2 · Pematang Siantar · Apr 2025 – Present</p>
+            </div>
+            <button class="exp-toggle" aria-label="toggle">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div class="exp-body">
+            <ul>
+              <li>Built a real-time <strong>Production Monitoring Dashboard</strong> with RBAC — role-scoped data per user level.</li>
+              <li>Developed a <strong>Kiosk Display System</strong> streaming live metrics to production-floor screens.</li>
+              <li>Led digitalization research across production workflows.</li>
+            </ul>
+            <div class="exp-tags">
+              <span>React.js</span><span>Node.js</span><span>WebSocket</span><span>RBAC</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-head">
+            <div>
+              <div class="exp-role-row">
+                <h3>Odoo Technical/Functional Developer & QA</h3>
+                <span class="badge-now">Now</span>
+              </div>
+              <p class="exp-meta">PT. Karyabhakti Manunggal · Indonesia · Okt 2025 – Present</p>
+            </div>
+            <button class="exp-toggle" aria-label="toggle">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div class="exp-body">
+            <ul>
+              <li>Architected full <strong>HRIS on Odoo 18 Community</strong> — employee data, attendance, payroll prep, three-tier RBAC.</li>
+              <li>Built custom models, views, menus, and access rules in Python & XML.</li>
+              <li>Ran UAT cycles and delivered iterative fixes.</li>
+            </ul>
+            <div class="exp-tags">
+              <span>Odoo 18</span><span>Python</span><span>XML</span><span>HRIS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-head">
+            <div>
+              <div class="exp-role-row">
+                <h3>Project Manager</h3>
+              </div>
+              <p class="exp-meta">PT. Medical Raksasa Indonesia · Medan · Apr 2025 – Agt 2025</p>
+            </div>
+            <button class="exp-toggle" aria-label="toggle">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div class="exp-body">
+            <ul>
+              <li>Led team building <strong>CVSaya & KADA</strong> mobile apps — Golang, NestJS, Next.js.</li>
+              <li>Personally implemented RESTful APIs in Golang; improved delivery efficiency by <strong>25%</strong>.</li>
+              <li>Facilitated Agile ceremonies, sprint planning, cross-team coordination.</li>
+            </ul>
+            <div class="exp-tags">
+              <span>Golang</span><span>NestJS</span><span>Next.js</span><span>Agile</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-head">
+            <div>
+              <div class="exp-role-row">
+                <h3>Odoo Developer — Consultant</h3>
+              </div>
+              <p class="exp-meta">PT. Karya Integrasi Teknologi · client PT. Yifang Group · Sep 2024 – Jan 2025</p>
+            </div>
+            <button class="exp-toggle" aria-label="toggle">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div class="exp-body">
+            <ul>
+              <li>Delivered Odoo ERP customisations across HR, inventory, and sales for three PT. Yifang entities.</li>
+              <li>Translated business requirements into Odoo module configs and Python/XML extensions.</li>
+            </ul>
+            <div class="exp-tags">
+              <span>Odoo</span><span>Python</span><span>XML</span><span>ERP</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-head">
+            <div>
+              <div class="exp-role-row">
+                <h3>Backend Developer & Engineer</h3>
+              </div>
+              <p class="exp-meta">PT. Delameta Bilano · Jakarta · Jan 2024 – Sep 2024</p>
+            </div>
+            <button class="exp-toggle" aria-label="toggle">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div class="exp-body">
+            <ul>
+              <li>Built REST APIs for a <strong>Toll Road Mobile App</strong> — real-time road conditions, weather, rest areas.</li>
+              <li>Developed <strong>Bus Fleet Monitoring System</strong> with GPS tracking, CCTV, and AI passenger counting.</li>
+              <li>Contributed to internal Odoo HRIS — custom dashboards and HR data modules.</li>
+            </ul>
+            <div class="exp-tags">
+              <span>Node.js</span><span>GPS API</span><span>CCTV</span><span>AI</span><span>Odoo</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-item">
+          <div class="exp-head">
+            <div>
+              <div class="exp-role-row">
+                <h3>Frontend Developer</h3>
+              </div>
+              <p class="exp-meta">CV. Alselli Media · Yogyakarta · Jul 2020 – Dec 2022</p>
+            </div>
+            <button class="exp-toggle" aria-label="toggle">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+          </div>
+          <div class="exp-body">
+            <ul>
+              <li>Built responsive UIs using React.js, Tailwind CSS, React Router; integrated APIs with Axios.</li>
+              <li>Optimised load performance via code-splitting and lazy loading.</li>
+            </ul>
+            <div class="exp-tags">
+              <span>React.js</span><span>Tailwind CSS</span><span>Axios</span><span>Git</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section sec-soft">
+    <div class="container">
+      <span class="sec-label">Projects</span>
+      <h2 class="sec-title">Selected work</h2>
+      <div class="proj-grid">
+
+        <a href="https://github.com/Okiramadani15" target="_blank" rel="noopener" class="proj-card featured proj-odoo">
+          <div class="proj-odoo-label">Main Project</div>
+          <span class="proj-num">01</span>
+          <h3>Odoo HRIS — PT. Karyabhakti Manunggal</h3>
+          <p>Full HRIS built from scratch on Odoo 18 Community — employee data, attendance, payroll preparation, and three-tier RBAC. Custom modules, views, menus, and access rules in Python & XML.</p>
+          <div class="proj-tags"><span>Odoo 18</span><span>Python</span><span>XML</span><span>HRIS</span><span>RBAC</span></div>
+          <span class="proj-arrow">↗</span>
+        </a>
+
+        <a href="https://github.com/Okiramadani15" target="_blank" rel="noopener" class="proj-card featured proj-odoo">
+          <div class="proj-odoo-label">ERP Consulting</div>
+          <span class="proj-num">02</span>
+          <h3>Odoo ERP — PT. Yifang Group</h3>
+          <p>Delivered Odoo ERP customisations across HR, inventory, and sales modules for three PT. Yifang Group entities. Translated business requirements into Python/XML module extensions.</p>
+          <div class="proj-tags"><span>Odoo</span><span>Python</span><span>XML</span><span>ERP</span><span>HR</span></div>
+          <span class="proj-arrow">↗</span>
+        </a>
+
+        <a href="https://github.com/Okiramadani15" target="_blank" rel="noopener" class="proj-card">
+          <span class="proj-num">03</span>
+          <h3>Production Monitoring Dashboard + Kiosk</h3>
+          <p>Real-time manufacturing KPI dashboard with role-scoped views and a dedicated production-floor kiosk display via WebSocket.</p>
+          <div class="proj-tags"><span>React.js</span><span>Node.js</span><span>WebSocket</span><span>RBAC</span></div>
+          <span class="proj-arrow">↗</span>
+        </a>
+
+        <a href="https://github.com/Okiramadani15" target="_blank" rel="noopener" class="proj-card">
+          <span class="proj-num">04</span>
+          <h3>CVSaya & KADA Integration Platform</h3>
+          <p>System integration and API layer for two healthcare/citizen apps. Led architecture, implemented Golang REST APIs, improved delivery by 25%.</p>
+          <div class="proj-tags"><span>Golang</span><span>NestJS</span><span>Next.js</span><span>REST API</span></div>
+          <span class="proj-arrow">↗</span>
+        </a>
+
+        <a href="https://github.com/Okiramadani15" target="_blank" rel="noopener" class="proj-card">
+          <span class="proj-num">05</span>
+          <h3>Smart Bus Fleet Monitoring</h3>
+          <p>Real-time dashboard for a public transit operator — GPS tracking, CCTV feeds, and AI-powered passenger counting.</p>
+          <div class="proj-tags"><span>Node.js</span><span>GPS API</span><span>AI</span></div>
+          <span class="proj-arrow">↗</span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section sec-dark">
+    <div class="container">
+      <span class="sec-label light">Contact</span>
+      <div class="contact-wrap">
+        <h2 class="contact-title">Let's work together.</h2>
+        <p class="contact-sub">Open to full-time roles, consulting, and interesting technical challenges. Usually reply within a day.</p>
+        <a href="mailto:okiramadani691@gmail.com" class="contact-email">
+          okiramadani691@gmail.com
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+        </a>
+        <div class="contact-links">
+          <a href="tel:085691042250">085691042250</a>
+          <a href="https://github.com/Okiramadani15" target="_blank" rel="noopener">github.com/Okiramadani15</a>
+          <span>Medan, Indonesia</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <div class="container footer-inner">
+        <span>© 2025 Oki Ramadani. All rights reserved.</span>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
